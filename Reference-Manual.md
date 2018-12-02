@@ -1,0 +1,1 @@
+Welcome to the PuppetScript Reference Manual.
