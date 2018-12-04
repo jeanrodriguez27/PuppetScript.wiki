@@ -13,8 +13,6 @@ Welcome to the PuppetScript Reference Manual! As its name suggests, here you wil
 The RIGIDBODY and CHARACTERCONTROLLER are both able to Jump, Dash, and Jetpack.
 
 ### Terms contained in the Scripts
-
-
 * Speed: float variable. The movement speed of the player in the game.
 
 * Gravity: float variable. The gravity applied to the player’s body in the game.
@@ -23,25 +21,24 @@ The RIGIDBODY and CHARACTERCONTROLLER are both able to Jump, Dash, and Jetpack.
 	* movex: Horizontal movement in the three-dimensional space
 	* movey: Upward (skyward) or downward movement in the three-dimensional space
 	* movez: Vertical movement in the three-dimensional space
-* Actions:
+* Supported Actions:
 	* Jump
 	* Sprint
 	* Walk
-	* Jetpack
-
+	* Jetpack <br/>
+The keys used to trigger said actions are set within the scripts <br/>
 ### Example code:
 
-`CHARACTERCONTROLLER
+`CHARACTERCONTROLLER` <br/>
+`Speed = 10.0` <br/>
+`Gravity = 0.1` <br/>
+`movex = Horizontal` <br/>
+`movey = NONE` <br/>
+`movez = Vertical` <br/>
+`JUMP = Key_Space` <br/>
+`DASH = Key_A` <br/>
+`JETPACK = Key_S` <br/>
 
-Speed = 10.0
-Gravity = 0.1
-movex = Horizontal
-movey = NONE
-movez = Vertical
-JUMP = Key_Space
-DASH = Key_A
-JETPACK = Key_S
-`
 
 ## Grammar Rules
 
