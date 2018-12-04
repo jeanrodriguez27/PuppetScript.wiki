@@ -37,11 +37,66 @@ The values for speed and gravity as well as the keys used to trigger supported a
 `movey = NONE` <br/>
 `movez = Vertical` <br/>
 `JUMP = Key_Space` <br/>
-`DASH = Key_A` <br/>
-`JETPACK = Key_S` <br/>
+`DASH = Key_Q` <br/>
+`JETPACK = Key_E` <br/>
+`WALK = Key_LeftShift`
 
 
 ## Grammar Rules
+Please note the order in which the terms are declared in the example code above. Note that this order must always be followed.
 
-
-
+Here is a list of the keys that can be assigned to the actions: <br/> 
+* 'Backspace'
+* 'Tab' 
+* 'SysReq'
+* 'Break'
+* 'CapsLock'
+* 'ScrollLock'
+* 'RightShift'
+* 'LeftShift'
+* 'RightControl'
+* 'LeftControl'
+* 'RightAlt'
+* 'LeftAlt'
+* 'RightCommand'
+* 'RightApple'
+* 'LeftCommand'
+* 'LeftWindows' 
+* 'RightWindows'
+* 'AltGr'
+* 'Help'
+* 'Print'
+* 'Clear'
+* 'Return'
+* 'Pause'
+* 'Escape'
+* 'Space'
+* 'Exclaim'
+* 'DoubleQuote'
+* 'Hash'
+* 'Dollar'
+* 'Ampersand'
+* 'Quote' 
+* 'LeftParen'
+* 'RightParen'
+* 'Asterisk'
+* 'Plus' 
+* 'Comma' 
+* 'Minus'
+* 'Period' 
+* 'Slash' 
+* 'Colon' 
+* 'Semicolon'
+* 'Less'
+* 'Equals'
+* 'Greater'
+* 'Question'
+* 'At'
+* 'LeftBracket'
+* 'Backslash'
+* 'RightBracket'
+* 'Caret'
+* 'Underscore'
+* 'BackQuote'
+* Letters
+    * 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'
