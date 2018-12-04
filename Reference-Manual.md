@@ -25,9 +25,10 @@ The RIGIDBODY and CHARACTERCONTROLLER are both able to Jump, Dash, and Jetpack.
 	* Jump
 	* Sprint
 	* Walk
-	* Jetpack <br/>
-The keys used to trigger said actions are set within the scripts <br/>
-### Example code:
+	* Jetpack
+
+The values for speed and gravity as well as the keys used to trigger supported actions are set within the scripts. This can be seen in the example code that follows. <br/>
+### Example code
 
 `CHARACTERCONTROLLER` <br/>
 `Speed = 10.0` <br/>
