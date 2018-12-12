@@ -10,3 +10,14 @@ Welcome to the PuppetScript Language Tutorial! Here we will teach you how to cre
 5. Run Script.py to generate the C# file
 6. In Unity create the game object that you wish to use and add either a rigidbody or character controller component (the one that matches your script)
 7. Then drag and drop that generated script into the object inspector
+
+## Video Tutorials
+
+The following video offers a tutorial and basic explanation of PuppetScript's syntax:
+
+[![Video Tutorial](https://img.youtube.com/vi/lx-hFQ87fn8/0.jpg)](https://www.youtube.com/watch?v=lx-hFQ87fn8)
+
+
+This next video tutorial includes demonstrations of the three scripts supported by PuppetScript:
+
+[![Video Tutorial](https://img.youtube.com/vi/LJFQkBjePXQ/0.jpg)](https://www.youtube.com/watch?v=LJFQkBjePXQ)
